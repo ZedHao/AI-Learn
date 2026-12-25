@@ -1,0 +1,14 @@
+CS336/cs336.py
+  h_7bc0108fa178ba 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "2dbac4d34fadb28506753d065e0bd5d1434b342e",
+  "prompts": {},
+  "humans": {
+    "h_7bc0108fa178ba": {
+      "author": "huangh3 <huangh3@trip.com>"
+    }
+  }
+}
